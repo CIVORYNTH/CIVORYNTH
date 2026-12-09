@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">CIVORYNTH — Ideas into meaningful progress</title>
+<desc id="desc">Midnight navy architectural banner with electric-blue geometry and restrained champagne-gold accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080F1C"/><stop offset=".58" stop-color="#0C1729"/><stop offset="1" stop-color="#101D33"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72D9F5"/><stop offset=".5" stop-color="#398BFF" stop-opacity=".8"/><stop offset="1" stop-color="#398BFF" stop-opacity=".08"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#D6B875" stop-opacity=".12"/><stop offset=".5" stop-color="#E8D5A5"/><stop offset="1" stop-color="#D6B875" stop-opacity=".12"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#398BFF" stop-opacity=".22"/><stop offset="1" stop-color="#398BFF" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8CA9CC" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1280" height="320" fill="url(#bg)"/><rect width="1280" height="320" fill="url(#grid)"/>
+<ellipse cx="1010" cy="160" rx="350" ry="230" fill="url(#glow)"/>
+<path d="M770 38H1198V282H846M815 62H1168V258H878" fill="none" stroke="#6B8DB8" stroke-opacity=".24"/>
+<path d="M900 282L1092 90H1198M846 258L1038 66" fill="none" stroke="url(#blue)" stroke-width="1.5"/>
+<path d="M1000 214L1100 64L1200 214Z" fill="none" stroke="#398BFF" stroke-opacity=".24" stroke-width="12"/>
+<path d="M1000 214L1100 64L1200 214Z" fill="none" stroke="url(#blue)" stroke-width="2"/>
+<path d="M1048 214L1100 140L1152 214M1100 64V258" fill="none" stroke="#72D9F5" stroke-opacity=".5"/>
+<path d="M960 258H1220" stroke="url(#gold)"/><path d="M980 238H1200" stroke="#398BFF" stroke-opacity=".25"/>
+<circle cx="1100" cy="64" r="3" fill="#D6B875"/><circle cx="1000" cy="214" r="2.5" fill="#72D9F5"/><circle cx="1200" cy="214" r="2.5" fill="#72D9F5"/>
+<text x="88" y="88" fill="#72D9F5" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="5" font-weight="600">OPEN SOURCE  /  INDEPENDENT WORK</text>
+<text x="84" y="169" fill="#F1F5FA" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="3">CIVORYNTH</text>
+<rect x="88" y="192" width="58" height="2" fill="#D6B875"/>
+<text x="88" y="230" fill="#DCE5F0" font-family="Arial,Helvetica,sans-serif" font-size="21">Ideas into meaningful progress.</text>
+<text x="88" y="270" fill="#9FB2CC" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2.5">LEARNING  ·  ACCESSIBILITY  ·  TECHNOLOGY</text>
+<text x="1190" y="298" text-anchor="end" fill="#D6B875" fill-opacity=".8" font-family="Arial,Helvetica,sans-serif" font-size="9" letter-spacing="2">EXPLORE  /  CREATE  /  IMPROVE</text>
+</svg>
