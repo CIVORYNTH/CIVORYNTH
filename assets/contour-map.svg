@@ -34,6 +34,15 @@
 <circle cx="553" cy="140" r="11" fill="#d7322b" stroke="#fbfaf6" stroke-width="2"/><text x="553" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">5</text>
 <path d="M564 140L590 119L700 119" fill="none" stroke="#d7322b" stroke-width="1.5"/><text x="700" y="111" font-size="11" font-weight="700">Practical Problem-solving</text>
 </g>
+
+<!-- Animated red location dot following the existing trail -->
+<g class="moving-dot">
+  <circle r="8" fill="#fbfaf6" opacity="0.95"/>
+  <circle r="5" fill="#d7322b" stroke="#ffffff" stroke-width="1.5"/>
+  <animateMotion dur="14s" repeatCount="indefinite" rotate="auto">
+    <mpath href="#cm-trail"/>
+  </animateMotion>
+</g>
 </g>
 
 <!-- legend panel -->
