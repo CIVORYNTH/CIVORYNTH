@@ -1,12 +1,21 @@
 # CIVORYNTH
 
+<p align="center">
+  <img src="assets/aurora-veil.svg" alt="CIVORYNTH banner: research, open source and technology" width="100%">
+</p>
+
+<p align="center">
+  <strong>RESEARCH · OPEN SOURCE · TECHNOLOGY</strong><br>
+  <sub>EXPLORE · CREATE · IMPROVE</sub>
+</p>
+
+---
+
 ## About Me
 
-I'm a research-oriented open-source contributor and the founder of CIVORYNTH, an open, community-driven initiative focused on learning, education, knowledge sharing, and practical problem-solving.
+I'm a research-oriented open-source contributor and the founder of [CIVORYNTH](https://github.com/CIVORYNTH-Community), an open, community-driven initiative focused on learning, education, knowledge sharing, and practical problem-solving.
 
-I'm interested in technology, digital accessibility, and exploring ways to address real-world challenges.
-
-I enjoy investigating existing solutions, evaluating ideas, and contributing to projects that create practical value. I'm continuously developing my technical and research skills through hands-on learning and open-source collaboration.
+I'm interested in technology, digital accessibility, and exploring ways to address real-world challenges. I enjoy investigating existing solutions, evaluating ideas, and contributing to projects that create practical value. I'm continuously developing my technical and research skills through hands-on learning and open-source collaboration.
 
 ## Current Focus
 
@@ -17,34 +26,24 @@ I enjoy investigating existing solutions, evaluating ideas, and contributing to 
 
 ## Skills & Tools
 
-**Tools & Technologies**
-- GitHub
-- Visual Studio Code
-- PowerShell
-- Markdown
+**Tools**  
+GitHub · Visual Studio Code · PowerShell · Markdown
 
-**Technical & Project Skills**
+**Technical and Project Skills**
 - Repository organisation and documentation
-- Technical writing
-- Open-source contribution workflows
-- Research and problem analysis
-- Project planning and evaluation
+- Technical writing and open-source contribution workflows
+- Research, problem analysis, project planning and evaluation
 - Documentation quality and consistency
-- Accessibility research
-- Community and governance documentation
+- Accessibility research and community documentation
 
-**Areas of Interest**
-- Open-source development
-- Digital accessibility
-- Education and learning technology
-- Knowledge sharing
-- Practical problem-solving
+**Areas of Interest**  
+Open-source development · Digital accessibility · Education and learning technology · Knowledge sharing · Practical problem-solving
 
 ## Projects
 
 ### CIVORYNTH
 
-Founder of CIVORYNTH, an open, community-driven initiative focused on learning, education, knowledge sharing, and practical problem-solving.
+An open, community-driven initiative focused on learning, education, knowledge sharing, and practical problem-solving.
 
 [Explore CIVORYNTH](https://github.com/CIVORYNTH-Community)
 
@@ -58,17 +57,21 @@ Contributing to open-source projects through development, documentation, researc
 
 ## Open-source Contributions
 
-I believe open-source projects benefit from contributions of many kinds, not only code.
-
-My areas of contribution include:
+I believe open-source projects benefit from contributions of many kinds, not only code. My areas of contribution include:
 
 - **Development:** Supporting software improvements and practical solutions.
 - **Documentation:** Creating and improving technical documentation and guides.
 - **Research:** Investigating problems and evaluating existing approaches.
-- **Testing & Quality:** Identifying issues and helping improve reliability and usability.
-- **Community Support:** Supporting collaboration, knowledge sharing, and constructive participation.
+- **Testing and quality:** Identifying issues and helping improve reliability and usability.
+- **Community support:** Supporting collaboration, knowledge sharing, and constructive participation.
 
 ## Research Interests
+
+The illustration below is conceptual artwork, not a geographic map or a record of completed research. Its five numbered route markers correspond to the areas of interest shown in the map legend. The route is illustrative and does not represent completed achievements or measured terrain.
+
+<p align="center">
+  <img src="assets/contour-map.svg" alt="Conceptual topographic illustration of areas of interest: digital accessibility, learning technology, open-source ecosystems, knowledge organisation and practical problem-solving. Not a geographic map." width="100%">
+</p>
 
 - **Open-source ecosystems:** Understanding how open-source projects grow, collaborate, and remain sustainable.
 - **Digital accessibility:** Exploring ways to make digital tools and services more accessible and inclusive.
@@ -78,7 +81,13 @@ My areas of contribution include:
 
 ## Milestones
 
-- Founded and established CIVORYNTH.
-- Created its initial governance and community policies.
+- Founded CIVORYNTH.
+- Established its initial governance and community policies.
 - Developed its project proposal and evaluation framework.
 - Began exploring open-source collaboration and research opportunities.
+
+---
+
+<p align="center"><strong>EXPLORE · CREATE · IMPROVE</strong></p>
+
+---
