@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CIVORYNTH/CIVORYNTH/main/assets/ryme/header.svg" alt="CIVORYNTH: Software Engineer at Apple in Cupertino, CA. LLMs, iOS, infrastructure; learning Go eventually." width="100%" />
+</p>
 
-<!--
-**CIVORYNTH/CIVORYNTH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CIVORYNTH/CIVORYNTH/main/assets/ryme/about.svg" alt="I build things that turn LLM rollouts into accountable workflows. Lately: agent observability, replayable runs, and the debugging tooling I wish existed when I started." width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CIVORYNTH/CIVORYNTH/main/assets/ryme/skills.svg" alt="Skills: TypeScript, Python, Swift, Rust, Postgres, Kubernetes, FastAPI, and React." width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/CIVORYNTH"><img src="https://raw.githubusercontent.com/CIVORYNTH/CIVORYNTH/main/assets/ryme/footer.svg" alt="Thanks for stopping by. LLMs, iOS, infrastructure; learning Go. GitHub: CIVORYNTH." width="100%" /></a>
+</p>
